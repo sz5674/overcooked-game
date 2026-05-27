@@ -1,4 +1,4 @@
-import { COOKED } from '../systems/RecipeSystem.js';
+import Phaser from 'phaser';
 
 const SPEED = 180;
 const INTERACT_DIST = 56;

@@ -1,3 +1,4 @@
+import Phaser from 'phaser';
 import { RECIPES } from './RecipeSystem.js';
 
 export class OrderSystem {
