@@ -24,8 +24,8 @@ export class GameScene extends Phaser.Scene {
 
     this._buildKitchen();
     this._createPlayer();
-    this._setupOrderSystem();
     this._setupUI();
+    this._setupOrderSystem();
     this._setupInput();
   }
 
